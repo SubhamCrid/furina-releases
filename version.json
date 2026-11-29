@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-19T21:37:15.220Z",
+  "updatedAt": "2026-11-29T03:58:39.657Z",
   "mobile": {
-    "version": "1.0.52",
-    "versionCode": 53,
-    "tag": "mobile-v1.0.52",
-    "publishedAt": "2026-11-19T21:17:02.240Z",
+    "version": "1.0.55",
+    "versionCode": 56,
+    "tag": "mobile-v1.0.55",
+    "publishedAt": "2026-11-29T03:58:39.649Z",
     "manifestUrl": "https://raw.githubusercontent.com/SubhamCrid/furina-releases/main/mobile/latest.yml"
   },
   "software": {
