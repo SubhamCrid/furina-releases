@@ -1,8 +1,8 @@
-version: 1.0.56
+version: 1.0.61
 files:
-  - url: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.56/Furina-Setup-1.0.56.exe
-    sha512: kP3xy2tZHHSxoQ7KbJZj8lCCwivGfuELhoInW19pagqsCm/yeqv6KAB7lgKIY78tLMHUSxxpTd3gXBo7dbng9g==
-    size: 88792867
-path: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.56/Furina-Setup-1.0.56.exe
-sha512: kP3xy2tZHHSxoQ7KbJZj8lCCwivGfuELhoInW19pagqsCm/yeqv6KAB7lgKIY78tLMHUSxxpTd3gXBo7dbng9g==
-releaseDate: 2026-11-29T04:03:08.381Z
+  - url: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.61/Furina-Setup-1.0.61.exe
+    sha512: Iat3mTfhV4J//f7L3hyT0lNKsfw4HdUF6A0JapOtue9KcxMxrcYY4HiI+PMnwcAyjDAnhA4OMkKKJRRqPZTuPg==
+    size: 88794767
+path: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.61/Furina-Setup-1.0.61.exe
+sha512: Iat3mTfhV4J//f7L3hyT0lNKsfw4HdUF6A0JapOtue9KcxMxrcYY4HiI+PMnwcAyjDAnhA4OMkKKJRRqPZTuPg==
+releaseDate: 2026-12-07T03:16:09.161Z
