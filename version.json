@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:19:45.202Z",
+  "updatedAt": "2026-12-10T03:33:10.107Z",
   "mobile": {
     "version": "1.0.55",
     "versionCode": 56,
@@ -8,10 +8,10 @@
     "manifestUrl": "https://raw.githubusercontent.com/SubhamCrid/furina-releases/main/mobile/latest.yml"
   },
   "software": {
-    "version": "1.0.62",
-    "tag": "software-v1.0.62",
-    "publishedAt": "2026-12-07T15:19:45.192Z",
+    "version": "1.0.63",
+    "tag": "software-v1.0.63",
+    "publishedAt": "2026-12-10T03:33:10.101Z",
     "manifestUrl": "https://raw.githubusercontent.com/SubhamCrid/furina-releases/main/software/latest.yml",
-    "setupUrl": "https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.62/Furina-Setup-1.0.62.exe"
+    "setupUrl": "https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.63/Furina-Setup-1.0.63.exe"
   }
 }
