@@ -1,0 +1,8 @@
+version: 1.0.63
+files:
+  - url: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.63/Furina-Setup-1.0.63.exe
+    sha512: s2vvQnTGdCq0bjnFi05Zt2juZTE36iEbxkCftITYvlKHWuJzc6a5IFgJ+yBEU7TJIxjdJ2YPevjwbMW8zvbINg==
+    size: 88796919
+path: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.63/Furina-Setup-1.0.63.exe
+sha512: s2vvQnTGdCq0bjnFi05Zt2juZTE36iEbxkCftITYvlKHWuJzc6a5IFgJ+yBEU7TJIxjdJ2YPevjwbMW8zvbINg==
+releaseDate: 2026-12-10T03:33:10.101Z
