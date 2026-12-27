@@ -1,0 +1,8 @@
+version: 1.0.69
+files:
+  - url: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.69/Furina-Setup-1.0.69.exe
+    sha512: F/K6FMxQCo0YGJRtaOCMMjjWYA0+kYA2bgilsquyR5cXP8FyXTNBBOavltvTBJ9eYiDMvZGiNEaXfG4lT3PpdQ==
+    size: 88867453
+path: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.69/Furina-Setup-1.0.69.exe
+sha512: F/K6FMxQCo0YGJRtaOCMMjjWYA0+kYA2bgilsquyR5cXP8FyXTNBBOavltvTBJ9eYiDMvZGiNEaXfG4lT3PpdQ==
+releaseDate: 2026-12-27T18:13:07.817Z
