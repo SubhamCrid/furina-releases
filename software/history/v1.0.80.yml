@@ -1,0 +1,8 @@
+version: 1.0.80
+files:
+  - url: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.80/Furina-Setup-1.0.80.exe
+    sha512: k4DAGBBrgHzq7Arooc++I3DEgDciIGVnNkOriWTIymG5VjA29EJYieQ0D+7tKQiB5pNk+nJ1EnYAFpcEdVAefQ==
+    size: 88874820
+path: https://github.com/SubhamCrid/furina-releases/releases/download/software-v1.0.80/Furina-Setup-1.0.80.exe
+sha512: k4DAGBBrgHzq7Arooc++I3DEgDciIGVnNkOriWTIymG5VjA29EJYieQ0D+7tKQiB5pNk+nJ1EnYAFpcEdVAefQ==
+releaseDate: 2026-12-27T21:51:08.186Z
